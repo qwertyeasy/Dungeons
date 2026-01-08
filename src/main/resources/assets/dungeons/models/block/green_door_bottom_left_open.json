@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "dungeons:block/green_door_bottom",
+    "top": "dungeons:block/key_door_top"
+  }
+}

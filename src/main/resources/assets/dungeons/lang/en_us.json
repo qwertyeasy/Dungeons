@@ -1,0 +1,17 @@
+{
+  "item.dungeons.ruby": "Ruby",
+  "item.dungeons.coin": "Coin",
+
+  "item.dungeons.yellow_key": "Yellow Key",
+  "item.dungeons.green_key": "Green Key",
+  "item.dungeons.purple_key": "Purple Key",
+  "item.dungeons.ruby_key": "Ruby Key",
+
+  "item.dungeons.ruby_door": "Ruby Lock Door",
+  "item.dungeons.yellow_door": "Yellow Lock Door",
+  "item.dungeons.green_door": "Green Lock Door",
+  "item.dungeons.purple_door": "Purple Lock Door",
+
+  "block.dungeons.dice_block": "Dice",
+  "block.dungeons.dark_blue_tile": "Dark Blue Tile"
+}

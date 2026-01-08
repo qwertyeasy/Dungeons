@@ -1,0 +1,17 @@
+{
+  "item.dungeons.ruby": "Рубин",
+  "item.dungeons.coin": "Монета",
+
+  "item.dungeons.yellow_key": "Жёлтый ключ",
+  "item.dungeons.green_key": "Зелёный ключ",
+  "item.dungeons.purple_key": "Фиолетовый ключ",
+  "item.dungeons.ruby_key": "Рубиновый ключ",
+
+  "item.dungeons.ruby_door": "Дверь с рубиновым замком",
+  "item.dungeons.yellow_door": "Дверь с жёлтым замком",
+  "item.dungeons.green_door": "Дверь с зелёным замком",
+  "item.dungeons.purple_door": "Дверь с фиолетовым замком",
+
+  "block.dungeons.dice_block": "Игральная кость",
+  "block.dungeons.dark_blue_tile": "Тёмно-синяя плита"
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "dungeons:block/cube_one",
+    "down":  "dungeons:block/cube_six",
+    "up":    "dungeons:block/cube_one",
+    "north": "dungeons:block/cube_three",
+    "south": "dungeons:block/cube_two",
+    "west":  "dungeons:block/cube_five",
+    "east":  "dungeons:block/cube_four"
+  }
+}

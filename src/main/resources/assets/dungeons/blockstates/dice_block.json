@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "dungeons:block/dice_block", "x": -90},
+    "facing=south": { "model": "dungeons:block/dice_block", "x": 90},
+    "facing=west":  { "model": "dungeons:block/dice_block", "z": 90 },
+    "facing=east":  { "model": "dungeons:block/dice_block", "z": -90},
+    "facing=up":  { "model": "dungeons:block/dice_block"},
+    "facing=down":  { "model": "dungeons:block/dice_block", "x": 180 }
+  }
+}

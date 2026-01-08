@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeons",
+  "version": "${version}",
+  "name": "Dungeons++",
+  "description": "Be Afraid Of Caves",
+  "authors": ["Me!"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/dungeons/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.qwertyeasy.dungeons.client.DungeonsDataGenerator"
+    ],
+    "client": [
+      "org.qwertyeasy.dungeons.client.DungeonsClient"
+    ],
+    "main": [
+      "org.qwertyeasy.dungeons.Dungeons"
+    ]
+  },
+  "mixins": [
+    "dungeons.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
